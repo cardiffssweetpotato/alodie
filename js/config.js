@@ -19,7 +19,7 @@ window.ODEL_CONFIG = Object.freeze({
 
   /* 2) 클릭·신청 저장 주소 (예: 구글 앱스 스크립트 웹앱 URL, https://script.google.com/macros/s/.../exec)
         비어 있으면 아무것도 보내지 않습니다. */
-  endpointUrl: '',
+  endpointUrl: 'https://script.google.com/macros/s/AKfycbx56tamRo-3ffodinZke3Pj6Kiuwa5W1SQuyzlx4Lk4NloMog2liztzefO3YWixZDdG/exec',
 
   /* 3) 개발 확인용 로컬 카운터 (localStorage). 주소 끝에 ?debug=1 을 붙이면 화면 구석에 숫자가 보입니다. */
   localCounter: true,
