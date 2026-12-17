@@ -15,7 +15,7 @@ window.ODEL_CONFIG = Object.freeze({
   }),
 
   /* 1) 메타 픽셀 ID (숫자만). 비어 있으면 픽셀을 불러오지 않습니다. */
-  metaPixelId: '',
+  metaPixelId: '2889305341470793',
 
   /* 2) 클릭·신청 저장 주소 (예: 구글 앱스 스크립트 웹앱 URL, https://script.google.com/macros/s/.../exec)
         비어 있으면 아무것도 보내지 않습니다. */
